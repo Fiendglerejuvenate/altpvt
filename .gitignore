@@ -1,0 +1,21 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+config.json
+morning_report.json
+notes.json
+discipline_log.json
+__pycache__/
+*.pyc
+server.log
+trader_profile.json
+trades.json
+.venv/
+server.log_fix.py
+gate_log.json
+alerts.json
+auto_trades.json
+uia_sample.txt
+*.tmp
+backups/
+uia_order_sample.txt
+_assistant.jpg
+trades_archive.json
